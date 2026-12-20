@@ -1,9 +1,13 @@
+import mem1 from '../memories/1.jpg';
+import mem2 from '../memories/2.jpg';
+import mem3 from '../memories/3.jpg';
+import mem4 from '../memories/4.jpg';
+import mem5 from '../memories/5.jpg';
+import mem6 from '../memories/6.jpg';
+
 /**
  * MEMORY GARDEN DATA
- * -----------------------------------------------------------------------------
- * Replace `image` with a path inside /public/memories/ (e.g., '/memories/photo1.jpg')
- * or a valid URL when you are ready to add real photographs.
- * No personal memories are invented — all entries use editable placeholders.
+ * Images are imported from src/memories so Vite bundles them for dev & production.
  */
 
 export const MEMORIES = [
@@ -12,7 +16,7 @@ export const MEMORIES = [
     title: 'Unexpectd confession',
     date: '22 aug 2026',
     caption: 'meet pannuvom nu nenaikala aana meet pannitom , enakula kulu kulu nu irunthuchi aana un kooda varum pothu bayam irunthuchii hehe',
-    image: '../memories/1.jpg',
+    image: mem1,
     palette: ['#d9a05b', '#4d6b53'],
   },
   {
@@ -20,7 +24,7 @@ export const MEMORIES = [
     title: 'i love you',
     date: '25 aug 2026',
     caption: 'Ni enaku msg la vanthu i love you nu sonna , nerla sonnathuku apro , atha na screenshot eduthu vachi paathu paathu vekka pattutu irunthenn',
-    image: '..memories/2.jpg',
+    image: mem2,
     palette: ['#e08e6d', '#355c50'],
   },
   {
@@ -28,7 +32,7 @@ export const MEMORIES = [
     title: 'First time going movie',
     date: '4 oct 2026',
     caption: 'namma first time plan potu padathuku ponathuu , first time eyy namma jolly ah suthitu irunthom anga inga nu poitu , apola rendu perum nalla feel aagitom nalla irunthuchilaa',
-    image: '../memories/3.jpg',
+    image: mem3,
     palette: ['#c99b6a', '#2c4c47'],
   },
   {
@@ -36,7 +40,7 @@ export const MEMORIES = [
     title: 'Introducing my friends to you',
     date: '18 oct 2026',
     caption: 'Kutty ah oru plan ah potu perunduraiku vanthu en frnds ah unna intro kuduthenn , anaiku hotel la vachi namma nerathuku current poiruchii , current ponathu ennavo nallathu thannn ',
-    image: '../memories/4.jpg',
+    image: mem4,
     palette: ['#a68cb5', '#2a423d'],
   },
   {
@@ -44,7 +48,7 @@ export const MEMORIES = [
     title: 'Ni ooti vitaley azhagu than',
     date: '3 nov 2026',
     caption: 'Ni ooti vitta na saptuteyy iruppen , anaikulam na nalla nimmathiya sapten , apro park la poye comedy pannitu irunthomm',
-    image: '../memories/5.jpg',
+    image: mem5,
     palette: ['#e3b868', '#1f4538'],
   },
   {
@@ -52,7 +56,7 @@ export const MEMORIES = [
     title: '1st video',
     date: '20 sep 2026',
     caption: 'Ithuthan namma rendu perum sernthu edutha 1st video , nalla rendu perum bakku bakku nu suthitu vada saptutu jolly ah irunthom laa',
-    image: '../memories/6.jpg',
+    image: mem6,
     palette: ['#d48c95', '#213d39'],
   },
 ];
